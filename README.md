@@ -5,7 +5,7 @@
 ![Reward](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/kampungamanah/oneliner-btc-ai-week/reward.svg)
 
 A single-sentence entry for the make.fun competition
-[One Line on Next Week: Bitcoin and AI Agents](https://make.fun/c/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e),
+[One Line on Next Week: Bitcoin and AI Agents](https://make.fun/bounty/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e),
 where entrants predict — as boldly or funnily as they can — what
 Bitcoin and AI agents will do in the week ahead.
 
